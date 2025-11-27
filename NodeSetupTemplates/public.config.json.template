@@ -1,0 +1,6 @@
+{
+  "name": "${DEFAULT_DEV_NAME}",
+  "github": "${DEFAULT_GITHUB_USER}",
+  "linkedIn": "${DEFAULT_LINKEDIN_USER}",
+  "ascii": "${DEFAULT_ASCII_ART}"
+}
